@@ -1,23 +1,18 @@
-<h1 align="center">
-<b>Evelia Coss </b>
-</h1>
+# Evelia Coss · eveliacoss.github.io
 
-### Bio
+Mi tarjeta de presentación en línea: https://eveliacoss.github.io/
+Mi sitio completo: https://eveliacoss.com/
 
-I am interested in gene regulation, lncRNAs, autoimmune disease, evolution and bioinformatics. Founding member of VieRnes de Bioinformatica en el LIIGH (bioinformatics fridays at @LIIGH-UNAM) and R-Ladies Morelia.
+## Cómo está hecha
 
-- Web page: https://viernesbioinformatica.github.io/ | Github: [ViernesBioinfo2024](https://github.com/EveliaCoss/ViernesBioinfo2024) and [ViernesBioinfo2023](https://github.com/EveliaCoss/ViernesBioinfo2023)
+Es una sola página HTML estática, sin R ni paso de compilación. GitHub Pages publica la rama `main` tal cual.
 
-### Education
+- `index.html`: toda la página (contenido, estilos y animaciones).
+- `chibi.png`: ilustración chibi del bloque final.
+- La foto de perfil se carga directamente desde GitHub (`https://github.com/EveliaCoss.png`).
 
-- Postdoctoral Fellowship | @LIIGH-UNAM | Dr. @Alejandra Medina-Rivera | February 2023 - Present
-- PhD in Plant Biotechnology | @Cinvestav UGA-Langebio, Mexico | Dr. @Selene Fernandez-Valverde | August 2018 - January 2023
+## Cómo editarla
 
-###  Experience
-
-Member of the @JAGUAR Project, @R-ladies Morelia, @RIABIO, @LupusRGMX, @CDSB Mexico and @ISCB RSG-Mexico.
-
-###  Repository Contributions:
-
-- Webpage Plants&Python | Github Plants&Python | Dr. Daniel H. Chitwood, Dr. Robert VanBuren and Alejandra Rougon-Cardoso
-- Transcriptome-guided annotation and functional classification of long non-coding RNAs in Arabidopsis thaliana | Github Transcriptome-guided_lncRNA_annotation | Dr. @Selene Fernandez-Valverde
+1. Edita `index.html` y ábrelo en el navegador para revisar.
+2. La página es bilingüe: cada texto existe dos veces, en `data-l="en"` y `data-l="es"`. Si cambias uno, cambia también el otro.
+3. Haz commit y push a `main`; el sitio se actualiza en un par de minutos.

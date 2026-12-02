@@ -1,5 +1,8 @@
-Este archivo de presentacion se baso en el de Monica Padilla y en la informacion del paquete postcards
+Diciembre 2026: el sitio se rediseñó como una página HTML estática (index.html), bilingüe ES/EN,
+con banner animado tipo videojuego. Ya no usa R ni el paquete postcards.
+
+Historia: la versión anterior (index.Rmd con postcards::jolla) se basó en la de Monica Padilla
+y en la información del paquete postcards. Sigue disponible en el historial de git.
 
 https://github.com/mpadilla905/mpadilla905.github.io/tree/master
-
 https://cran.r-project.org/web/packages/postcards/readme/README.html
